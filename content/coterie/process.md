@@ -5,7 +5,7 @@ draft: false
 categories: ["poetry"]
 tags: ["poetry", "chapbook", "collection", "featured"]
 aliases: 
-    - "/process/"
+- "/process/"
 summary: "Process" is a collection of poems on making, changing, and breaking. I wrote and compiled it in a two week span of my Spring 2026 semester as part of my honors poetry project.
 ---
 # The Process of Process
