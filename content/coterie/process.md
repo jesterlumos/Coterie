@@ -5,8 +5,8 @@ draft: false
 categories: ["poetry"]
 tags: ["poetry", "chapbook", "collection", "featured"]
 aliases: 
-- "/process/"
-summary: "Process" is a collection of poems on making, changing, and breaking. I wrote and compiled it in a two week span of my Spring 2026 semester as part of my honors poetry project.
+    - "/process/"
+summary: '"Process" is a collection of poems on making, changing, and breaking. I wrote and compiled it in a two week span of my Spring 2026 semester as part of my honors poetry project.'
 ---
 # The Process of Process
 The below timeline documents my journey in the production of "Process." Check back later for a digital flipbook, each poem posted as a series, and reader-submitted content. If you have a physical copy of "Process" and want to share your "intermission" page or any other thoughts, email [jesterlumos@gmail.com](mailto:jesterlumos@gmail.com) and include:
